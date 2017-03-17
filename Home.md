@@ -50,6 +50,10 @@ Coding: 8 hours
 
 ![Schematic](https://github.com/LoyMcGuire/Reaction-Wheel/blob/master/Schematic.jpg?raw=true)
 
+## Video of Progress
+
+<https://youtu.be/JNfCMK-XPKg>
+
 ## The Future
 
 The system has room for improvement. I am going to implement a reversible ESC in order to enable it to balance upright instead of only reversing direction. Also, the system as it is now causes a lot of vibrations, and since the accelerometer is attached directly to the rig it experiences those vibrations, causing it to experience a lot of noise that interferes when trying to balance it upright. I am searching for a damping mechanism so that I can reduce these vibrations, allowing the IMU to give accurate readings. I have also been looking into creating a PID equation in order to balance the frame, and will be developing that further as I get other components to improve the performance of the reaction wheel.
