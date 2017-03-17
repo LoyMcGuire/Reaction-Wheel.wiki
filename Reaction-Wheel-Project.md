@@ -1,5 +1,3 @@
-Welcome to the Reaction-Wheel wiki!
-
 ## Inspiration
 
 A reaction wheel, or momentum wheel, uses the angular momentum generated when the motor spins the wheel mass in order to generate a reaction momentum on the frame so that it can change it's angular velocity. A device called the Cubli, created at ETH Zurich[\[1\]](http://www.idsc.ethz.ch/research-dandrea/research-projects/cubli.html), utilizes 3 of these within a cube that allows it to stabilize on an edge and even a corner, even after experiencing an excitation force or when the floor it stands on changes dynamically. It's 3 mass wheels are parallel to one plane, either the X, Y, or Z plane. By spinning these masses in accordance to it's position and the excitation it experiences it is able to balance itself in 3 dimensions. I have built a test rig based off of the 1-D Cubli test. The rig constrains a square frame by only allowing it to rotate about one corner. The motor is attached to a mount connected to the frame, this allows the wheel mass to be close to the frame.
