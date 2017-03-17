@@ -6,6 +6,8 @@ A reaction wheel, or momentum wheel, uses the angular momentum generated when th
 
 ![Test Rig](https://github.com/LoyMcGuire/Reaction-Wheel/blob/master/IMG_20170316_221148310.jpg)
 
+![Test Rig Angled](https://github.com/LoyMcGuire/Reaction-Wheel/blob/master/IMG_20170316_221343862.jpg?raw=true)
+ 
 ## The Sensor
 
 The sensor used is the MPU 6050 IMU(Inertial Measuring Unit). This chip has a 3 DOF accelerometer and 3 DOF gyroscope. The range of each sensor can be chosen when setting up the chip. The gyroscope ranges are 250, 500, 1000, and 2000 degrees/second, while the accelerometer ranges are 2g, 4g, 8g, and 16g. The higher the range the less precision it has, so for my purpose I chose 250 degrees/second for the gyroscope and 2g for the accelerometer.
