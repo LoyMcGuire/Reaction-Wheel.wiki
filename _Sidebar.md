@@ -1,0 +1,8 @@
+* [Inspiration](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#inspiration)
+* [The Sensor](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#the-sensor)
+* [What I Did](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#what-i-did)
+* [Time Breakdown](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#time-breakdown)
+* [Schematic](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#schematic)
+* [Video of Progress](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#video-of-progress)
+* [The Future](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#the-future)
+* [Annotated References](https://github.com/LoyMcGuire/Reaction-Wheel/wiki#annotated-references)
